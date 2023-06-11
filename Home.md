@@ -1,4 +1,4 @@
-# My Entry Profile
+# My Entry Level Profile
 
 ## About Me
 I'm Patipat, a software engineering student at Thammasat University. I'm passionate about developing business logic, ERP systems, and conducting system analysis. I am a diligent and patient learner, prioritizing comprehensive knowledge acquisition in a methodical manner.
